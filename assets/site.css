@@ -209,3 +209,8 @@ p { margin: 0; }
   .masthead .shell { gap: 14px; }
   .brand span { font-size: 17px; }
 }
+
+/* ---------- App Store badge (official Apple artwork) ---------- */
+.cta-row { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin: 28px 0 12px; }
+.badge-link { display: inline-flex; align-items: center; }
+.badge-link img { height: 48px; width: auto; display: block; }
