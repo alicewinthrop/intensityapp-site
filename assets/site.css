@@ -231,6 +231,6 @@ p { margin: 0; }
 .guide-list { list-style: none; padding-left: 0 !important; display: grid; gap: 12px; }
 .guide-list li { background: var(--glass); border: 1px solid var(--line); border-radius: var(--r-card); padding: 18px 22px; }
 .guide-list li + li { margin-top: 0 !important; }
-.table-wrap.wide table { min-width: 560px; }
+.table-wrap.wide table { min-width: 660px; }
 .callout h3 { margin-bottom: 10px; }
 .callout p + p { margin-top: 12px; }
